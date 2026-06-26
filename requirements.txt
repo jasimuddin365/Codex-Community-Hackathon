@@ -1,0 +1,33 @@
+# ============================================================================
+# QueueStorm Investigator — Production Dependencies
+# Python 3.12+
+# ============================================================================
+
+# --- Web Framework -----------------------------------------------------------
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+
+# --- Validation / Settings ---------------------------------------------------
+pydantic==2.10.3
+pydantic-settings==2.7.0
+
+# --- HTTP / OpenAI Client ----------------------------------------------------
+httpx==0.28.1
+openai==1.59.9
+
+# --- Fuzzy Matching ----------------------------------------------------------
+rapidfuzz>=3.10,<4.0
+
+# --- Utilities ---------------------------------------------------------------
+python-dotenv==1.0.1
+orjson==3.10.12
+
+# --- Testing -----------------------------------------------------------------
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+
+# --- Logging / Observability -------------------------------------------------
+# structlog is optional but recommended for structured logging
+structlog==24.4.0
